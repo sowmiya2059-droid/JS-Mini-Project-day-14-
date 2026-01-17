@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Mini Project(Day14)</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /*1*/
+.container {
+    width: 500px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sentence {
+    background: #eef3ff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    border: none;
+    color: white;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.results {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.correct { color: green; }
+.incorrect { color: red; }
+/*2*/
+
+.container2 {
+    width: 450px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f2f6ff;
+    border-radius: 6px;
+    font-size: 17px;
+}
+
+.aqi-good { color: green; }
+.aqi-moderate { color: orange; }
+.aqi-poor { color: red; }
+/*3*/
+
+.container3 {
+    width: 420px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button {
+    background: #24292e;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 15px;
+    padding: 15px;
+    background: #eef3ff;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.profile-box {
+    text-align: center;
+}
+
+.profile-box img {
+    width: 110px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+/*4*/
+
+.container4 {
+    width: 380px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f2f6ff;
+    border-radius: 6px;
+    font-size: 17px;
+}
+/*5*/
+
+.container5 {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #357bd8;
+}
+
+.result {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+/*6*/
+.container6 {
+    width: 90%;
+    max-width: 600px;
+    background: #1c2942;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #0a0a0a;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    font-size: 14px;
+}
+
+#datePicker,
+button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    background: #1572d3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0d5fb2;
+}
+
+.result img {
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.result iframe {
+    width: 100%;
+    height: 300px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+    </style>
+</head>
+<body>
+<h1>Mini Project  1 :  Typing Speed Tester (Fetch API)</h1>
+    <div class="container">
+    <h2>Typing Speed Test</h2>
+
+    <div id="sentence" class="sentence">Loading sentence...</div>
+
+    <textarea id="inputBox" placeholder="Start typing here..." disabled></textarea>
+
+    <button id="startBtn">Start Test</button>
+
+    <div class="results">
+        <p><strong>Time Taken:</strong> <span id="time">0</span> sec</p>
+        <p><strong>Typing Speed:</strong> <span id="wpm">0</span> WPM</p>
+    </div>
+</div>
+    <script>
+let sentenceEl = document.getElementById("sentence");
+let inputBox = document.getElementById("inputBox");
+let startBtn = document.getElementById("startBtn");
+
+let timeEl = document.getElementById("time");
+let wpmEl = document.getElementById("wpm");
+
+let startTime, endTime, originalSentence;
+
+// Fetch random sentence from API
+async function loadSentence() {
+    sentenceEl.textContent = "Loading sentence...";
+    const response = await fetch("https://api.quotable.io/random");
+    const data = await response.json();
+    originalSentence = data.content;
+    sentenceEl.textContent = originalSentence;
+}
+
+startBtn.addEventListener("click", async () => {
+    await loadSentence();
+    inputBox.value = "";
+    inputBox.disabled = false;
+    inputBox.focus();
+    
+    timeEl.textContent = 0;
+    wpmEl.textContent = 0;
+
+    startTime = new Date();
+});
+
+// Track typing
+inputBox.addEventListener("input", () => {
+    let typedText = inputBox.value;
+
+    if (typedText === originalSentence) {
+        endTime = new Date();
+
+        let totalTime = (endTime - startTime) / 1000;
+        timeEl.textContent = totalTime.toFixed(2);
+
+        let wordCount = originalSentence.split(" ").length;
+        let wpm = (wordCount / totalTime) * 60;
+        wpmEl.textContent = Math.round(wpm);
+
+        inputBox.disabled = true;
+    }
+});
+    </script><hr>
+
+<h1>Mini Project 2 : Real-Time Air Quality Checker (Fetch API)</h1>
+   
+<div class="container2">
+    <h2>Live Air Quality Index (AQI)</h2>
+
+    <select id="citySelect">
+        <option value="Delhi">Delhi</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Bengaluru">Bengaluru</option>
+        <option value="Kolkata">Kolkata</option>
+    </select>
+
+    <button id="fetchBtn">Check AQI</button>
+
+    <div id="result" class="result-box">
+        Select a city to view AQI.
+    </div>
+</div>
+
+     <script>
+        const fetchBtn = document.getElementById("fetchBtn");
+const citySelect = document.getElementById("citySelect");
+const result = document.getElementById("result");
+
+const API_KEY = "YOUR_API_KEY"; // Replace with your API key
+
+fetchBtn.addEventListener("click", () => {
+    const city = citySelect.value;
+    getAQI(city);
+});
+
+// Fetch AQI Data
+async function getAQI(city) {
+    result.innerHTML = "Fetching data...";
+
+    try {
+        const url = https://api.waqi.info/feed/${city}/?token=${API_KEY};
+        const response = await fetch(url);
+        const data = await response.json();
+
+        if (data.status !== "ok") {
+            result.innerHTML = "Error fetching AQI data.";
+            return;
+        }
+
+        const aqi = data.data.aqi;
+        const pm25 = data.data.iaqi.pm25?.v || "N/A";
+        const pm10 = data.data.iaqi.pm10?.v || "N/A";
+        const o3 = data.data.iaqi.o3?.v || "N/A";
+
+        const advice = getHealthAdvice(aqi);
+        const aqiClass = getAQIClass(aqi);
+
+        result.innerHTML = `
+            <p><strong>City:</strong> ${city}</p>
+            <p><strong>AQI:</strong> <span class="${aqiClass}">${aqi}</span></p>
+            <p><strong>PM2.5:</strong> ${pm25}</p>
+            <p><strong>PM10:</strong> ${pm10}</p>
+            <p><strong>O₃:</strong> ${o3}</p>
+            <p><strong>Health Advice:</strong> ${advice}</p>
+        `;
+    } catch (err) {
+        result.innerHTML = "Unable to connect to air quality server.";
+    }
+}
+
+// AQI Level Color Coding
+function getAQIClass(aqi) {
+    if (aqi <= 50) return "aqi-good";
+    if (aqi <= 150) return "aqi-moderate";
+    return "aqi-poor";
+}
+
+// Health Advice
+function getHealthAdvice(aqi) {
+    if (aqi <= 50) return "Air quality is good. Enjoy outdoor activities!";
+    if (aqi <= 150) return "Air quality is moderate. Sensitive groups should take caution.";
+    return "Air quality is poor. Minimize outdoor activities.";
+}
+     </script><hr>
+
+<h1>MINI PROJECT 3: GitHub User Finder</h1>
+    
+<div class="container3">
+    <h2>GitHub User Finder</h2>
+
+    <input type="text" id="usernameInput" placeholder="Enter GitHub username...">
+    <button id="searchBtn">Search</button>
+
+    <div id="result" class="result-box">
+        Enter a username to get GitHub details.
+    </div>
+</div>
+     
+     <script>
+        const searchBtn = document.getElementById("searchBtn");
+const usernameInput = document.getElementById("usernameInput");
+const Result = document.getElementById("result");
+
+searchBtn.addEventListener("click", () => {
+    const username = usernameInput.value.trim();
+
+    if (username === "") {
+        result.innerHTML = "<p class='error'>Please enter a username.</p>";
+        return;
+    }
+
+    fetchGitHubUser(username);
+});
+
+async function fetchGitHubUser(username) {
+    result.innerHTML = "Fetching data...";
+
+    try {
+        const response = await fetch(https://api.github.com/users/${username});
+
+        if (!response.ok) {
+            result.innerHTML = "<p class='error'>❌ User not found.</p>";
+            return;
+        }
+
+        const data = await response.json();
+
+        result.innerHTML = `
+            <div class="profile-box">
+                <img src="${data.avatar_url}" alt="Profile Image" />
+                <h3>${data.name || data.login}</h3>
+                <p><strong>Bio:</strong> ${data.bio || "No bio available."}</p>
+                <p><strong>Public Repos:</strong> ${data.public_repos}</p>
+                <p><strong>Followers:</strong> ${data.followers}</p>
+            </div>
+        `;
+    } catch {
+        result.innerHTML = "<p class='error'>⚠️ Unable to connect to GitHub API.</p>";
+    }
+}
+     </script><hr>
+
+<h1>MINI PROJECT 4: Currency Converter</h1>
+   <div class="container4">
+    <h2>Currency Converter</h2>
+
+    <label>Amount:</label>
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <label>From:</label>
+    <select id="fromCurrency"></select>
+
+    <label>To:</label>
+    <select id="toCurrency"></select>
+
+    <button id="convertBtn">Convert</button>
+
+    <div id="result" class="result-box">Enter details to convert.</div>
+</div>
+    <script>
+        const fromCurrency = document.getElementById("fromCurrency");
+const toCurrency = document.getElementById("toCurrency");
+const amount = document.getElementById("amount");
+const convertBtn = document.getElementById("convertBtn");
+const rEsult = document.getElementById("result");
+
+let rates = {};
+
+// Load currency list from API
+async function loadCurrencies() {
+    const res = await fetch("https://api.exchangerate-api.com/v4/latest/USD");
+    const data = await res.json();
+
+    rates = data.rates;
+
+    // Populate dropdowns
+    Object.keys(rates).forEach(currency => {
+        fromCurrency.innerHTML += <option value="${currency}">${currency}</option>;
+        toCurrency.innerHTML += <option value="${currency}">${currency}</option>;
+    });
+
+    // Default selections
+    fromCurrency.value = "USD";
+    toCurrency.value = "INR";
+}
+
+loadCurrencies();
+
+// Convert currency
+convertBtn.addEventListener("click", () => {
+    const amt = amount.value;
+
+    if (amt === "" || amt <= 0) {
+        result.innerHTML = "⚠️ Enter a valid amount.";
+        return;
+    }
+
+    const from = fromCurrency.value;
+    const to = toCurrency.value;
+
+    const convertedValue = (amt / rates[from]) * rates[to];
+
+    result.innerHTML = `
+        <p><strong>${amt} ${from}</strong> = <strong>${convertedValue.toFixed(2)} ${to}</strong></p>
+    `;
+});
+    </script><hr>
+    
+<h1>Mini project 5 :Dictionary App</h1>
+       <div class="container5">
+    <h2>Dictionary App</h2>
+    <input type="text" id="wordInput" placeholder="Enter a word...">
+    <button id="searchBtn">Search</button>
+
+    <div id="result" class="result"></div>
+</div>
+
+    <script>
+        document.getElementById("searchBtn").addEventListener("click", fetchDefinition);
+
+function fetchDefinition() {
+    const word = document.getElementById("wordInput").value.trim();
+    const result = document.getElementById("result");
+
+    if (word === "") {
+        result.innerHTML = "<p>Please enter a word.</p>";
+        return;
+    }
+
+    result.innerHTML = "<p>Loading...</p>";
+
+    fetch(https://api.dictionaryapi.dev/api/v2/entries/en/${word})
+        `.then(response => response.json()`)
+        .then(data => {
+            if (data.title === "No Definitions Found") {
+                result.innerHTML = <p>No definition found for "<strong>${word}</strong>".</p>;
+                return;
+            }
+
+            const meaning = data[0].meanings[0];
+            const definition = meaning.definitions[0].definition;
+            const example = meaning.definitions[0].example || "No example available";
+            const partOfSpeech = meaning.partOfSpeech;
+            const phonetic = data[0].phonetic || "N/A";
+
+            result.innerHTML = `
+                <h3>${word}</h3>
+                <p><strong>Phonetic:</strong> ${phonetic}</p>
+                <p><strong>Part of Speech:</strong> ${partOfSpeech}</p>
+                <p><strong>Definition:</strong> ${definition}</p>
+                <p><strong>Example:</strong> ${example}</p>
+            `;
+        })
+        .catch(err => {
+            result.innerHTML = <p>Error fetching data.</p>;
+        });
+}
+    </script><hr>
+
+<h1>Mini project 6 : NASA Picture of the Day Viewer</h1>
+    <div class="container6">
+    <h2>NASA Astronomy Picture of the Day</h2>
+
+    <label for="datePicker">Select a Date:</label>
+    <input type="date" id="datePicker">
+
+    <button id="fetchBtn">Get Picture</button>
+
+    <div id="result" class="result"></div>
+</div>
+
+    <script>
+        const apiKey = "DEMO_KEY";
+
+document.getElementById("fetchBtn").addEventListener("click", fetchAPOD);
+
+// Load today's APOD on page load
+window.onload = fetchAPOD;
+
+function fetchAPOD() {
+    const date = document.getElementById("datePicker").value;
+    const result = document.getElementById("result");
+
+    let url = https://api.nasa.gov/planetary/apod?api_key=${apiKey};
+    if (date) url +=` &date=${date}`;
+
+    result.innerHTML = "<p>Loading...</p>";
+
+    fetch(url)
+        .then(res => res.json())
+        .then(data => {
+            if (data.code === 400) {
+                result.innerHTML = <p>Error: ${data.msg}</p>;
+                return;
+            }
+
+            const media =
+                data.media_type === "image"
+                    ?` <img src="${data.url}" alt="${data.title}"`>
+                    : <iframe src="${data.url}" frameborder="0"></iframe>;
+
+            result.innerHTML = `
+                <h3>${data.title}</h3>
+                <p><em>${data.date}</em></p>
+                ${media}
+                <p style="margin-top: 10px;">${data.explanation}</p>
+            `;
+        })
+        .catch(() => {
+            result.innerHTML = "<p>Failed to fetch data.</p>";
+        });
+}
+    </script>
+
+    
+</body>
+</html>
